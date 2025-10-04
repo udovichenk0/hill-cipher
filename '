@@ -1,0 +1,17 @@
+#include <stdint.h>
+#include <stdio.h>
+
+#define M 3
+
+int main() {
+  uint8_t K[M][M] = {{17, 17, 5}, {21, 18, 21}, {2, 2, 19}};
+
+  const char *plaintext = "paymoremoney";
+
+  // p a y = 15 0 4mod(61)
+
+  int a = -2;
+  printf("test: %b\n", a);
+
+  return 0;
+}
